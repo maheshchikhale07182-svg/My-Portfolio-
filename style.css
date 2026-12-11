@@ -1,0 +1,281 @@
+
+/* General Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(90deg, #141e30, #243b55) !important;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #00d4ff !important;
+}
+
+/* All Sections */
+section {
+    padding: 80px 0;
+}
+
+/* Home Section */
+#home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #355c7d);
+    color: white;
+}
+
+#home h1 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+#home p {
+    font-size: 18px;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 25px;
+    padding: 10px 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Section Headings */
+section h2 {
+    font-weight: bold;
+    color: #243b55;
+    margin-bottom: 30px;
+}
+
+/* Contact Form */
+form input,
+form textarea {
+    border-radius: 10px !important;
+    padding: 12px !important;
+}
+
+/* Footer */
+footer {
+    background: #141e30;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    #home h1 {
+        font-size: 32px;
+    }
+
+    section {
+        padding: 55px 0;
+    }
+}
+
+
+/* Home Animation */
+#home h1 {
+    animation: slideDown 1s ease;
+}
+
+#home p {
+    animation: slideUp 1.2s ease;
+}
+
+#home .btn {
+    background: #00d4ff;
+    color: #141e30;
+    border: none;
+    font-weight: bold;
+}
+
+#home .btn:hover {
+    background: white;
+    color: #141e30;
+}
+
+/* Animations */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Stylish Skills and Project Cards */
+#skills .card,
+#projects .card,
+#education .card {
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+    border-top: 4px solid #00bcd4;
+    transition: all 0.4s ease;
+}
+
+#skills .card:hover,
+#projects .card:hover,
+#education .card:hover {
+    transform: translateY(-12px) scale(1.03);
+    background: linear-gradient(135deg, #ffffff, #e3f7ff);
+    box-shadow: 0 15px 30px rgba(0, 150, 200, 0.2);
+}
+
+#skills .card h5,
+#projects .card h5,
+#education .card h5 {
+    color: #243b55;
+    font-weight: bold;
+}
+
+/* Stylish Contact Form */
+#contact form {
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+#contact input,
+#contact textarea {
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    border-color: #00bcd4;
+    box-shadow: 0 0 8px rgba(0, 188, 212, 0.3);
+}
+
+#contact button {
+    background: linear-gradient(90deg, #141e30, #355c7d);
+    color: white;
+    border: none;
+}
+
+#contact button:hover {
+    background: #00bcd4;
+    color: #141e30;
+}
+
+/* Navbar Stylish Effect */
+.navbar {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.navbar .nav-link {
+    position: relative;
+    font-weight: 500;
+}
+
+.navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #00d4ff;
+    left: 0;
+    bottom: 2px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover::after {
+    width: 100%;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-mode section {
+    background-color: #121212;
+    color: white;
+}
+
+body.dark-mode section h2 {
+    color: #00d4ff;
+}
+
+body.dark-mode .card {
+    background-color: #1e1e1e;
+    color: white;
+    border: 1px solid #333;
+}
+
+body.dark-mode .card h5 {
+    color: #00d4ff;
+}
+
+body.dark-mode #contact form {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode #contact input,
+body.dark-mode #contact textarea {
+    background-color: #333;
+    color: white;
+    border-color: #555;
+}
+
+body.dark-mode #contact input::placeholder,
+body.dark-mode #contact textarea::placeholder {
+    color: #ccc;
+}
